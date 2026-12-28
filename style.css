@@ -45,4 +45,24 @@ input[type='range']::-webkit-slider-thumb{
     background-color: lightseagreen;
     cursor: pointer;
 }
-
+input[type='color']{
+    appearance: none;
+    width: 100px;
+    height: 40px;
+    border: none;
+    outline: none;
+}
+.image{
+    height: 76vh;
+    width: 90%;
+    margin: auto  ;
+    background-color: rgb(21, 103, 103);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+img{
+    width: 70%;
+    height: 66vh;
+    margin: auto , 0;
+}
